@@ -1,17 +1,3 @@
-# 北航医工科研与工程训练
-
-**Raspberry Pi 5 + ESP32 九轴 IMU 入门与运行手册**
-
-本项目用于在树莓派 5 上通过 Arduino IDE 给微雪电子 `General Driver for Robots` 开发板中的 ESP32 编译和烧录程序，并读取板载九轴 IMU 数据。
-
-本手册是在以下资料和实际调试结果的基础上整理的：
-
-- [原始 FlowUs 教程：基于树莓派的 ESP32 开发](https://flowus.cn/share/37c63cfd-e1af-4244-9766-cb81d897ac7e)
-- [微雪电子：General Driver for Robots 官方资料](https://www.waveshare.net/wiki/General_Driver_for_Robots)
-- [Espressif：Arduino-ESP32 官方安装说明](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html)
-- [Arduino 官方软件下载页](https://www.arduino.cc/en/software)
-
-
 ## 🌟 特别鸣谢
 
 <table>
@@ -29,6 +15,20 @@
   </tr>
 </table>
 <br>
+
+# 北航医工科研与工程训练
+
+**Raspberry Pi 5 + ESP32 九轴 IMU 入门与运行手册**
+
+本项目用于在树莓派 5 上通过 Arduino IDE 给微雪电子 `General Driver for Robots` 开发板中的 ESP32 编译和烧录程序，并读取板载九轴 IMU 数据。
+
+本手册是在以下资料和实际调试结果的基础上整理的：
+
+- [原始 FlowUs 教程：基于树莓派的 ESP32 开发](https://flowus.cn/share/37c63cfd-e1af-4244-9766-cb81d897ac7e)
+- [微雪电子：General Driver for Robots 官方资料](https://www.waveshare.net/wiki/General_Driver_for_Robots)
+- [Espressif：Arduino-ESP32 官方安装说明](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html)
+- [Arduino 官方软件下载页](https://www.arduino.cc/en/software)
+
 ## 1. 先理解整个系统
 
 这套系统里有三层设备，各自负责不同的工作：
