@@ -1,4 +1,6 @@
-# Raspberry Pi 5 + ESP32 九轴 IMU 入门与运行手册
+# 北航医工科研与工程训练
+
+**Raspberry Pi 5 + ESP32 九轴 IMU 入门与运行手册**
 
 本项目用于在树莓派 5 上通过 Arduino IDE 给微雪电子 `General Driver for Robots` 开发板中的 ESP32 编译和烧录程序，并读取板载九轴 IMU 数据。
 
